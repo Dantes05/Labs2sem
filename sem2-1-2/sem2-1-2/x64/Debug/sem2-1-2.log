@@ -1,0 +1,14 @@
+﻿  Source.c
+D:\Labs\sem2-1-2\sem2-1-2\Source.c(36,8): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\Labs\sem2-1-2\sem2-1-2\Source.c(38,15): warning C4087: GetConsoleCP: объявление с "void"-списком параметров
+D:\Labs\sem2-1-2\sem2-1-2\Source.c(39,21): warning C4087: GetConsoleOutputCP: объявление с "void"-списком параметров
+D:\Labs\sem2-1-2\sem2-1-2\Source.c(56,18): warning C4047: =: "char" отличается по уровням косвенного обращения от "char [5]"
+D:\Labs\sem2-1-2\sem2-1-2\Source.c(91,48): warning C4047: функция: "const char *" отличается по уровням косвенного обращения от "char"
+D:\Labs\sem2-1-2\sem2-1-2\Source.c(91,42): warning C4024: strcmp: различные типы для формального и фактического параметров 2
+D:\Labs\sem2-1-2\sem2-1-2\Source.c(92,39): warning C4047: =: "char" отличается по уровням косвенного обращения от "char *"
+D:\Labs\sem2-1-2\sem2-1-2\Source.c(117,10): warning C4477: "printf": в строке форматирования "%s" требуется аргумент типа "char *", но вариативный аргумент "1" имеет тип "int"
+D:\Labs\sem2-1-2\sem2-1-2\Source.c(117,10): warning C4313: printf: конфликт "%s" в строке формата с аргументом 1 типа "int"
+D:\Labs\sem2-1-2\sem2-1-2\Source.c(111,6): warning C4101: year: неиспользованная локальная переменная
+D:\Labs\sem2-1-2\sem2-1-2\Source.c(111,19): warning C4101: day: неиспользованная локальная переменная
+D:\Labs\sem2-1-2\sem2-1-2\Source.c(111,12): warning C4101: month: неиспользованная локальная переменная
+  sem2-1-2.vcxproj -> D:\Labs\sem2-1-2\x64\Debug\sem2-1-2.exe

@@ -1,0 +1,8 @@
+D:\Labs\3-1-1sharp\3-1-1sharp\obj\Debug\3-1-1sharp.csproj.AssemblyReference.cache
+D:\Labs\3-1-1sharp\3-1-1sharp\obj\Debug\3-1-1sharp.csproj.SuggestedBindingRedirects.cache
+D:\Labs\3-1-1sharp\3-1-1sharp\obj\Debug\3-1-1sharp.csproj.CoreCompileInputs.cache
+D:\Labs\3-1-1sharp\3-1-1sharp\bin\Debug\3-1-1sharp.exe.config
+D:\Labs\3-1-1sharp\3-1-1sharp\bin\Debug\3-1-1sharp.exe
+D:\Labs\3-1-1sharp\3-1-1sharp\bin\Debug\3-1-1sharp.pdb
+D:\Labs\3-1-1sharp\3-1-1sharp\obj\Debug\3-1-1sharp.exe
+D:\Labs\3-1-1sharp\3-1-1sharp\obj\Debug\3-1-1sharp.pdb

@@ -1,0 +1,8 @@
+D:\Labs\indzadanie\indzadanie\bin\Debug\indzadanie.exe.config
+D:\Labs\indzadanie\indzadanie\bin\Debug\indzadanie.exe
+D:\Labs\indzadanie\indzadanie\bin\Debug\indzadanie.pdb
+D:\Labs\indzadanie\indzadanie\obj\Debug\indzadanie.csproj.AssemblyReference.cache
+D:\Labs\indzadanie\indzadanie\obj\Debug\indzadanie.csproj.SuggestedBindingRedirects.cache
+D:\Labs\indzadanie\indzadanie\obj\Debug\indzadanie.csproj.CoreCompileInputs.cache
+D:\Labs\indzadanie\indzadanie\obj\Debug\indzadanie.exe
+D:\Labs\indzadanie\indzadanie\obj\Debug\indzadanie.pdb

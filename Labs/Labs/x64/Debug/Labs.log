@@ -1,0 +1,3 @@
+﻿  laba1.c
+D:\Labs\Labs\Labs\laba1.c(15,8): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Labs.vcxproj -> D:\Labs\Labs\x64\Debug\Labs.exe

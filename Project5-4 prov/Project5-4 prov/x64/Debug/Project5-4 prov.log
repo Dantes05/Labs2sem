@@ -1,0 +1,3 @@
+﻿  Source.c
+D:\Labs\Project5-4 prov\Project5-4 prov\Source.c(12,8): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Project5-4 prov.vcxproj -> D:\Labs\Project5-4 prov\x64\Debug\Project5-4 prov.exe

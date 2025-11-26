@@ -1,0 +1,4 @@
+﻿  Source.c
+D:\Labs\oaip2-4-2\oaip2-4-2\funcs.h(27,15): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Labs\oaip2-4-2\oaip2-4-2\funcs.h(50,16): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  oaip2-4-2.vcxproj -> D:\Labs\oaip2-4-2\x64\Debug\oaip2-4-2.exe

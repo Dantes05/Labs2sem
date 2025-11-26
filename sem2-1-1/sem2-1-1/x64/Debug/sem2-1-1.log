@@ -1,0 +1,4 @@
+﻿  Source.c
+D:\Labs\sem2-1-1\sem2-1-1\Source.c(55,8): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\Labs\sem2-1-1\sem2-1-1\Source.c(105,25): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+  sem2-1-1.vcxproj -> D:\Labs\sem2-1-1\x64\Debug\sem2-1-1.exe

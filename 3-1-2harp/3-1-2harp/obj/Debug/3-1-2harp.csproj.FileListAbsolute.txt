@@ -1,0 +1,8 @@
+D:\Labs\3-1-2harp\3-1-2harp\bin\Debug\3-1-2harp.exe.config
+D:\Labs\3-1-2harp\3-1-2harp\bin\Debug\3-1-2harp.exe
+D:\Labs\3-1-2harp\3-1-2harp\bin\Debug\3-1-2harp.pdb
+D:\Labs\3-1-2harp\3-1-2harp\obj\Debug\3-1-2harp.csproj.AssemblyReference.cache
+D:\Labs\3-1-2harp\3-1-2harp\obj\Debug\3-1-2harp.csproj.SuggestedBindingRedirects.cache
+D:\Labs\3-1-2harp\3-1-2harp\obj\Debug\3-1-2harp.csproj.CoreCompileInputs.cache
+D:\Labs\3-1-2harp\3-1-2harp\obj\Debug\3-1-2harp.exe
+D:\Labs\3-1-2harp\3-1-2harp\obj\Debug\3-1-2harp.pdb

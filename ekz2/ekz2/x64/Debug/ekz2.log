@@ -1,0 +1,4 @@
+﻿  Source.c
+D:\Labs\ekz2\ekz2\Source.c(13,8): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\Labs\ekz2\ekz2\Source.c(31,47): warning C4047: =: "int *" отличается по уровням косвенного обращения от "int **"
+  ekz2.vcxproj -> D:\Labs\ekz2\x64\Debug\ekz2.exe

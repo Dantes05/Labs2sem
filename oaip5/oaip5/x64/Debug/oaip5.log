@@ -1,0 +1,5 @@
+﻿  main.c
+D:\Labs\oaip5\oaip5\main.c(9,6): warning C4101: d: неиспользованная локальная переменная
+  realisation.c
+  Создание кода...
+  oaip5.vcxproj -> D:\Labs\oaip5\x64\Debug\oaip5.exe

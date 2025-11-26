@@ -1,0 +1,3 @@
+﻿  1.c
+D:\Labs\oaip2-2-1\oaip2-2-1\1.c(61,12): warning C4047: return: "int" отличается по уровням косвенного обращения от "int *"
+  oaip2-2-1.vcxproj -> D:\Labs\oaip2-2-1\x64\Debug\oaip2-2-1.exe

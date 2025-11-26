@@ -1,0 +1,8 @@
+﻿  3.c
+D:\Labs\vlad\vlad\3.c(66,29): warning C4133: функция: несовместимые типы - из "position [4]" в "const char *"
+D:\Labs\vlad\vlad\3.c(68,20): warning C4477: "printf": в строке форматирования "%-11s" требуется аргумент типа "char *", но вариативный аргумент "3" имеет тип "position"
+D:\Labs\vlad\vlad\3.c(74,29): warning C4133: функция: несовместимые типы - из "position [4]" в "char *"
+D:\Labs\vlad\vlad\3.c(75,20): warning C4477: "printf": в строке форматирования "%-11s" требуется аргумент типа "char *", но вариативный аргумент "3" имеет тип "position"
+D:\Labs\vlad\vlad\3.c(134,60): warning C4474: "printf" : для строки формата передано слишком много аргументов
+D:\Labs\vlad\vlad\3.c(134,60): message : заполнители и их параметры ожидают переменное число аргументов в количестве 2, но было предоставлено 3
+  vlad.vcxproj -> D:\Labs\vlad\x64\Debug\vlad.exe

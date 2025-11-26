@@ -1,0 +1,5 @@
+﻿  2-3.c
+D:\Labs\laba2-3\laba2-3\2-3.c(27,73): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+D:\Labs\laba2-3\laba2-3\2-3.c(28,20): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+D:\Labs\laba2-3\laba2-3\2-3.c(29,50): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  laba2-3.vcxproj -> D:\Labs\laba2-3\x64\Debug\laba2-3.exe

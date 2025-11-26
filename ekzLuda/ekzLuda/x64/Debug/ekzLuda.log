@@ -1,0 +1,4 @@
+﻿  Source.c
+D:\Labs\ekzLuda\ekzLuda\Source.c(14,8): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\Labs\ekzLuda\ekzLuda\Source.c(38,6): error C2086: int k: переопределение
+D:\Labs\ekzLuda\ekzLuda\Source.c(18): message : см. объявление "k"

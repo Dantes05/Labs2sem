@@ -1,0 +1,3 @@
+﻿  main.c
+D:\Labs\defend\defend\main.c(14,8): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+  defend.vcxproj -> D:\Labs\defend\x64\Debug\defend.exe

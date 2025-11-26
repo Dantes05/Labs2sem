@@ -1,0 +1,4 @@
+﻿  Source.cpp
+D:\Labs\laba4kp\laba4kp\Source.cpp(61,1): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+D:\Labs\laba4kp\laba4kp\Source.cpp(56): warning C4715: fileProcessing: значение возвращается не при всех путях выполнения
+  laba4kp.vcxproj -> D:\Labs\laba4kp\x64\Debug\laba4kp.exe

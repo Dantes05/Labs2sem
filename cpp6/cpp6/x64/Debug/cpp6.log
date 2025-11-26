@@ -1,0 +1,120 @@
+﻿  func.cpp
+D:\Labs\cpp6\cpp6\func.h(6,6): error C2182: "insertNode": недопустимое использование "void"
+D:\Labs\cpp6\cpp6\func.h(6,17): error C2065: Node: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(6,24): error C2065: headRef: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(6,33): error C2062: тип "int" не требуется
+D:\Labs\cpp6\cpp6\func.h(7,6): error C2182: "deleteList": недопустимое использование "void"
+D:\Labs\cpp6\cpp6\func.h(7,17): error C2065: Node: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(7,24): error C2065: headRef: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(8,20): error C2065: Node: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(8,26): error C2065: head: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(8,32): error C2062: тип "int" не требуется
+D:\Labs\cpp6\cpp6\func.h(9,6): error C2182: "moveDuplicatesToStart": недопустимое использование "void"
+D:\Labs\cpp6\cpp6\func.h(9,28): error C2065: Node: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(9,35): error C2065: headRef: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(10,6): error C2182: "displayList": недопустимое использование "void"
+D:\Labs\cpp6\cpp6\func.h(10,18): error C2065: Node: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(10,24): error C2065: head: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(19,6): error C2365: insertNode: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(6): message : см. объявление "insertNode"
+D:\Labs\cpp6\cpp6\func.h(20,21): error C3861: createNode: идентификатор не найден
+D:\Labs\cpp6\cpp6\func.h(34,6): error C2365: deleteList: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(7): message : см. объявление "deleteList"
+D:\Labs\cpp6\cpp6\func.h(44,6): error C2365: searchElement: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(8): message : см. объявление "searchElement"
+D:\Labs\cpp6\cpp6\func.h(55,6): error C2365: moveDuplicatesToStart: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(9): message : см. объявление "moveDuplicatesToStart"
+D:\Labs\cpp6\cpp6\func.h(102,6): error C2365: displayList: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(10): message : см. объявление "displayList"
+D:\Labs\cpp6\cpp6\func.cpp(4,13): error C2011: Node: переопределение типа "struct"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(10,31): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(11,12): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(12,12): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(16,6): error C2365: insertNode: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(6): message : см. объявление "insertNode"
+D:\Labs\cpp6\cpp6\func.cpp(24,23): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(25,30): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(27,16): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(31,6): error C2365: deleteList: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(7): message : см. объявление "deleteList"
+D:\Labs\cpp6\cpp6\func.cpp(35,26): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(36,9): warning C4150: удаление указателя на неполный тип "Node"; деструктор не вызван
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(41,6): error C2365: searchElement: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(8): message : см. объявление "searchElement"
+D:\Labs\cpp6\cpp6\func.cpp(44,12): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(47,26): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(52,6): error C2365: moveDuplicatesToStart: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(9): message : см. объявление "moveDuplicatesToStart"
+D:\Labs\cpp6\cpp6\func.cpp(53,8): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(63,29): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(68,16): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(70,21): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(70,34): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(77,28): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(81,28): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(82,24): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(86,28): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(90,26): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(94,16): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(99,6): error C2365: displayList: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(10): message : см. объявление "displayList"
+D:\Labs\cpp6\cpp6\func.cpp(102,24): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+D:\Labs\cpp6\cpp6\func.cpp(103,26): error C2027: использование неопределенного типа "Node"
+D:\Labs\cpp6\cpp6\func.h(12): message : см. объявление "Node"
+  Source.cpp
+D:\Labs\cpp6\cpp6\func.h(6,6): error C2182: "insertNode": недопустимое использование "void"
+D:\Labs\cpp6\cpp6\func.h(6,17): error C2065: Node: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(6,24): error C2065: headRef: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(6,33): error C2062: тип "int" не требуется
+D:\Labs\cpp6\cpp6\func.h(7,6): error C2182: "deleteList": недопустимое использование "void"
+D:\Labs\cpp6\cpp6\func.h(7,17): error C2065: Node: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(7,24): error C2065: headRef: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(8,20): error C2065: Node: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(8,26): error C2065: head: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(8,32): error C2062: тип "int" не требуется
+D:\Labs\cpp6\cpp6\func.h(9,6): error C2182: "moveDuplicatesToStart": недопустимое использование "void"
+D:\Labs\cpp6\cpp6\func.h(9,28): error C2065: Node: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(9,35): error C2065: headRef: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(10,6): error C2182: "displayList": недопустимое использование "void"
+D:\Labs\cpp6\cpp6\func.h(10,18): error C2065: Node: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(10,24): error C2065: head: необъявленный идентификатор
+D:\Labs\cpp6\cpp6\func.h(19,6): error C2365: insertNode: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(6): message : см. объявление "insertNode"
+D:\Labs\cpp6\cpp6\func.h(20,21): error C3861: createNode: идентификатор не найден
+D:\Labs\cpp6\cpp6\func.h(34,6): error C2365: deleteList: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(7): message : см. объявление "deleteList"
+D:\Labs\cpp6\cpp6\func.h(44,6): error C2365: searchElement: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(8): message : см. объявление "searchElement"
+D:\Labs\cpp6\cpp6\func.h(55,6): error C2365: moveDuplicatesToStart: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(9): message : см. объявление "moveDuplicatesToStart"
+D:\Labs\cpp6\cpp6\func.h(102,6): error C2365: displayList: переопределение; предыдущим определением было "переменная данных"
+D:\Labs\cpp6\cpp6\func.h(10): message : см. объявление "displayList"
+D:\Labs\cpp6\cpp6\Source.cpp(22,9): error C2064: результатом вычисления фрагмента не является функция, принимающая 2 аргументов
+D:\Labs\cpp6\cpp6\Source.cpp(26,5): error C2064: результатом вычисления фрагмента не является функция, принимающая 1 аргументов
+D:\Labs\cpp6\cpp6\Source.cpp(28,5): error C2064: результатом вычисления фрагмента не является функция, принимающая 1 аргументов
+D:\Labs\cpp6\cpp6\Source.cpp(31,5): error C2064: результатом вычисления фрагмента не является функция, принимающая 1 аргументов
+D:\Labs\cpp6\cpp6\Source.cpp(33,5): error C2064: результатом вычисления фрагмента не является функция, принимающая 1 аргументов
+  Создание кода...

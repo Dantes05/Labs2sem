@@ -1,0 +1,10 @@
+﻿  main.c
+D:\Labs\defend1\defend1\main.c(12,8): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\Labs\defend1\defend1\main.c(28,65): error C2065: i: необъявленный идентификатор
+D:\Labs\defend1\defend1\main.c(29,24): error C2065: i: необъявленный идентификатор
+D:\Labs\defend1\defend1\main.c(32,3): error C2059: синтаксическая ошибка: }
+D:\Labs\defend1\defend1\main.c(52,31): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+D:\Labs\defend1\defend1\main.c(53,13): error C2065: min: необъявленный идентификатор
+D:\Labs\defend1\defend1\main.c(53,29): error C2065: max: необъявленный идентификатор
+D:\Labs\defend1\defend1\main.c(53,35): error C2065: min: необъявленный идентификатор
+D:\Labs\defend1\defend1\main.c(55,1): fatal  error C1004: непредвиденное обнаружение конца файла

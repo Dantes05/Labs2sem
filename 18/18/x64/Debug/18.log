@@ -1,0 +1,6 @@
+﻿  func.cpp
+D:\Labs\18\18\func.cpp(19,26): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Source.cpp
+D:\Labs\18\18\Source.cpp(5,1): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  Создание кода...
+  18.vcxproj -> D:\Labs\18\x64\Debug\18.exe

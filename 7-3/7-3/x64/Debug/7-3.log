@@ -1,0 +1,4 @@
+﻿  Source.c
+D:\Labs\7-3\7-3\Source.c(13,8): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\Labs\7-3\7-3\Source.c(27,47): warning C4047: =: "int *" отличается по уровням косвенного обращения от "int **"
+  7-3.vcxproj -> D:\Labs\7-3\x64\Debug\7-3.exe

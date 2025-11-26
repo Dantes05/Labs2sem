@@ -1,0 +1,8 @@
+D:\Labs\laba4sharp\laba4sharp\bin\Debug\laba4sharp.exe.config
+D:\Labs\laba4sharp\laba4sharp\bin\Debug\laba4sharp.exe
+D:\Labs\laba4sharp\laba4sharp\bin\Debug\laba4sharp.pdb
+D:\Labs\laba4sharp\laba4sharp\obj\Debug\laba4sharp.csproj.AssemblyReference.cache
+D:\Labs\laba4sharp\laba4sharp\obj\Debug\laba4sharp.csproj.SuggestedBindingRedirects.cache
+D:\Labs\laba4sharp\laba4sharp\obj\Debug\laba4sharp.csproj.CoreCompileInputs.cache
+D:\Labs\laba4sharp\laba4sharp\obj\Debug\laba4sharp.exe
+D:\Labs\laba4sharp\laba4sharp\obj\Debug\laba4sharp.pdb

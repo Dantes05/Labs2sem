@@ -1,0 +1,3 @@
+﻿  task1.c
+D:\Labs\protaction2\protaction2\task1.c(59,2): warning C4098: main: функция типа "void", возвращающая значение
+  protaction2.vcxproj -> D:\Labs\protaction2\x64\Debug\protaction2.exe

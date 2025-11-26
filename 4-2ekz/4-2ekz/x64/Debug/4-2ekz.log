@@ -1,0 +1,3 @@
+﻿  Source.cpp
+D:\Labs\4-2ekz\4-2ekz\Source.cpp(104,23): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+  4-2ekz.vcxproj -> D:\Labs\4-2ekz\x64\Debug\4-2ekz.exe

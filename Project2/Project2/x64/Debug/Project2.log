@@ -1,0 +1,5 @@
+﻿  Source.c
+D:\Labs\Project2\Project2\Source.c(9,2): warning C4013: SetConsoleCP: нет определения; предполагается "extern" с возвратом типа "int"
+D:\Labs\Project2\Project2\Source.c(10,2): warning C4013: SetConsoleOutputCP: нет определения; предполагается "extern" с возвратом типа "int"
+D:\Labs\Project2\Project2\Source.c(28,2): warning C4013: system: нет определения; предполагается "extern" с возвратом типа "int"
+  Project2.vcxproj -> D:\Labs\Project2\x64\Debug\Project2.exe

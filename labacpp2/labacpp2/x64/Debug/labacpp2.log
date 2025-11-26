@@ -1,0 +1,3 @@
+﻿  Sourc.cpp
+D:\Labs\labacpp2\labacpp2\Sourc.cpp(16,9): warning C4101: temp: неиспользованная локальная переменная
+  labacpp2.vcxproj -> D:\Labs\labacpp2\x64\Debug\labacpp2.exe

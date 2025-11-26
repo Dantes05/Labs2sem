@@ -1,0 +1,3 @@
+﻿  Source.cpp
+D:\Labs\laba4cpp\laba4cpp\Header.h(17,9): warning C4101: temp: неиспользованная локальная переменная
+  laba4cpp.vcxproj -> D:\Labs\laba4cpp\x64\Debug\laba4cpp.exe

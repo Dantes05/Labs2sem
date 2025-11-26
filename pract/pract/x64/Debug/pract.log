@@ -1,0 +1,8 @@
+﻿  Source.c
+D:\Labs\pract\pract\Source.c(29,8): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\Labs\pract\pract\Source.c(66,41): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+D:\Labs\pract\pract\Source.c(122,51): warning C4474: "printf" : для строки формата передано слишком много аргументов
+D:\Labs\pract\pract\Source.c(122,51): message : заполнители и их параметры ожидают переменное число аргументов в количестве 2, но было предоставлено 3
+D:\Labs\pract\pract\Source.c(57,7): warning C4101: position: неиспользованная локальная переменная
+D:\Labs\pract\pract\Source.c(73,7): warning C4101: positionNumber: неиспользованная локальная переменная
+  pract.vcxproj -> D:\Labs\pract\x64\Debug\pract.exe
